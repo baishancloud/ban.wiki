@@ -32,7 +32,7 @@ BAN由多个按照地理位置分布的节点（Node）组成，每个节点是�
 
 得益于白山云遍布全球的数据中心，BAN也是全球性的服务网络。目前白山云在全球的数据中心分布如下图所示：
 
-
+![](https://github.com/baishancloud/ban/blob/e3ab48b2c41c86f0605d139b772e54eca6fca66b/images/BANpops.png)
 
 # 后续计划
 
